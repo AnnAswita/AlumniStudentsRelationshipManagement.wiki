@@ -1,28 +1,41 @@
-### Welcome to the AlumniStudentsRelationshipManagement wiki!
+Alumni–Student Relationship Management System
+--------------------------------------------------------------------------------------------------------------------------------------------------
+--> Overview <--
 
-### Purpose:
-This page introduces the project and provides a starting point for documenting ideas, tasks, and progress. It is intended to give the team and any new contributors a clear overview of what the project is about.
+The Alumni–Student Relationship Management System is a microservices-based platform designed to enhance engagement between students and alumni. It enables structured mentorship, communication, event participation, and opportunity sharing through a distributed architecture.
 
-### Content:
+--> Architecture Summary <--
 
-## Introduction
+The system is built using Spring Boot microservices, where each service represents a bounded context:
 
-The Alumni Student Relationship Management system aims to improve communication and engagement between the university and its alumni. The system will help maintain alumni contact information, track participation in events and programs, and support initiatives that strengthen long-term relationships with former students.
+User Service → User management and authentication
+Mentorship Service → Mentorship lifecycle
+Messaging Service → Conversations and communication
+Event Service → Event management
+Opportunity Service → Job and internship opportunities
+API Aggregator → Central request routing
+Eureka Server → Service discovery
 
-## Project Goals
+--> Quick Start <--
+Start Eureka Server → http://localhost:8761
+Start all services (User, Mentorship, Messaging, Event, Opportunity)
+Start API Aggregator
+Verify all services are registered in Eureka
 
-Maintain an up-to-date alumni database.
 
-Enable smooth communication with alumni for events, newsletters, and surveys.
+-> Navigate to detailed sections:
 
-Support the collection of feedback and participation records from alumni.
+[[Architecture Overview]]
+[[Setup and Run Guide]]
+[[User Service]]
+[[Mentorship Service]]
+[[Messaging Service]]
+[[Event Service]]
+[[Opportunity Service]]
+[[Testing and Integration]]
+[[Event Storming and Domain Storytelling]]
+[[Resilience and Configuration]]
+[[Team Contribution]]
 
-Provide a central reference for the team to record ideas, updates, and documentation.
-
-## Notes
-
-This page will be updated over time as the project progresses.
-
-Additional sections, such as modules, features, or workflows, will be added gradually.
-
-The focus now is on creating a shared space for collaboration and documentation.
+--> Repository <--
+https://github.com/AnnAswita/AlumniStudentsRelationshipManagement
