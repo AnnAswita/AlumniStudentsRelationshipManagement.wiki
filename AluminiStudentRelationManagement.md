@@ -39,3 +39,6 @@ Verify all services are registered in Eureka
 
 --> Repository <--
 https://github.com/AnnAswita/AlumniStudentsRelationshipManagement
+
+--> Deployment <--
+[[Deployment]]
